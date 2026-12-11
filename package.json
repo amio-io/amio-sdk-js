@@ -12,6 +12,8 @@
   },
   "scripts": {
     "test": "mocha \"test/**/*.test.js\"",
+    "test:ci": "mocha \"test/unit/**/*.test.js\" \"test/integration_tests/**/*.test.js\"",
+    "test:e2e": "mocha \"test/e2e/**/*.test.js\"",
     "can-publish-nix": "npm info $npm_package_name version | npm-version-bump-checker"
   },
   "dependencies": {

@@ -36,7 +36,7 @@ jobs:
 
       - run:
           name: Tests
-          command: npm run-script test
+          command: npm run-script test:ci
 
       - persist_to_workspace:
           root: ~/amio-sdk-js
