@@ -17,7 +17,7 @@
     "can-publish-nix": "npm info $npm_package_name version | npm-version-bump-checker"
   },
   "dependencies": {
-    "axios": "0.31.0",
+    "axios": "0.34.0",
     "debug": "3.1.0",
     "ramda": "0.24.1"
   },
