@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "chai": "4.1.2",
-    "mocha": "7.1.2",
+    "mocha": "12.0.3",
     "moment": "2.29.4",
     "npm-version-bump-checker": "1.0.5"
   }
